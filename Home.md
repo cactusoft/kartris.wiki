@@ -2,4 +2,6 @@ Kartris is an ecommerce solution built with ASP.NET and MS SQL Server, designed 
 
 The code is VB.NET / web forms.
 
+See the [Kartris Web Site](https://www.kartris.com) for full details.
+
 
